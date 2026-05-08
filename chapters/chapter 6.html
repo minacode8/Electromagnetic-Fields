@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Poisson & Laplace Equations</title>
+
+<link rel="stylesheet" href="chapters.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="top">
+<div class="chapter">CHAPTER 6</div>
+<div class="main-title">POISSON & LAPLACE EQUATIONS</div>
+</div>
+
+<div class="grid">
+
+<!-- 1 -->
+
+<div class="box blue w6">
+
+<div class="header">
+<div class="num">1</div>
+<div class="bar">POISSON EQUATION</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Poisson Equation</h3>
+<div class="eq">
+\[
+\nabla^2V=
+-\frac{\rho_v}{\varepsilon}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Cartesian Form</h3>
+<div class="eq">
+\[
+\frac{\partial^2V}{\partial x^2}+
+\frac{\partial^2V}{\partial y^2}+
+\frac{\partial^2V}{\partial z^2}
+=
+-\frac{\rho_v}{\varepsilon}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Electric Field</h3>
+<div class="eq">
+\[
+\vec E=-\nabla V
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 2 -->
+
+<div class="box green w6">
+
+<div class="header">
+<div class="num">2</div>
+<div class="bar">LAPLACE EQUATION</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Laplace Equation</h3>
+<div class="eq">
+\[
+\nabla^2V=0
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Charge Free Region</h3>
+<div class="eq">
+\[
+\rho_v=0
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Uniform Medium</h3>
+<div class="eq">
+\[
+\varepsilon=\text{constant}
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 3 -->
+
+<div class="box purple w4">
+
+<div class="header">
+<div class="num">3</div>
+<div class="bar">GRADIENT</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Gradient Operator</h3>
+<div class="eq">
+\[
+\nabla=
+\hat a_x\frac{\partial}{\partial x}+
+\hat a_y\frac{\partial}{\partial y}+
+\hat a_z\frac{\partial}{\partial z}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Electric Field</h3>
+<div class="eq">
+\[
+\vec E=-\nabla V
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 4 -->
+
+<div class="box orange w4">
+
+<div class="header">
+<div class="num">4</div>
+<div class="bar">LAPLACIAN</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Laplacian</h3>
+<div class="eq">
+\[
+\nabla^2V=
+\nabla\cdot\nabla V
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Cartesian Form</h3>
+<div class="eq">
+\[
+\nabla^2V=
+\frac{\partial^2V}{\partial x^2}+
+\frac{\partial^2V}{\partial y^2}+
+\frac{\partial^2V}{\partial z^2}
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 5 -->
+
+<div class="box cyan w4">
+
+<div class="header">
+<div class="num">5</div>
+<div class="bar">PARALLEL PLATES</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Potential</h3>
+<div class="eq">
+\[
+V(x)=
+\frac{V_0}{d}x
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Electric Field</h3>
+<div class="eq">
+\[
+\vec E=
+-\frac{V_0}{d}\hat a_x
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 6 -->
+
+<div class="box pink w6">
+
+<div class="header">
+<div class="num">6</div>
+<div class="bar">BOUNDARY CONDITIONS</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Known Potential</h3>
+<div class="eq">
+\[
+V=V_0
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Electric Field Relation</h3>
+<div class="eq">
+\[
+\vec E=-\nabla V
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Normal Component</h3>
+<div class="eq">
+\[
+D_n=\rho_s
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 7 -->
+
+<div class="box brown w6">
+
+<div class="header">
+<div class="num">7</div>
+<div class="bar">USEFUL NOTES</div>
+</div>
+
+<div class="card notes">
+
+<ul>
+
+<li>Poisson equation is used when charge exists.</li>
+
+<li>Laplace equation is used in charge free regions.</li>
+
+<li>Electric field points toward decreasing potential.</li>
+
+<li>Potential solutions depend on boundary conditions.</li>
+
+<li>Laplacian is the divergence of gradient.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<div>\(V\) : Volt (V)</div>
+
+<div>\(\vec E\) : Volt/meter (V/m)</div>
+
+<div>\(\rho_v\) : Coulomb/m³ (C/m³)</div>
+
+<div>\(\rho_s\) : Coulomb/m² (C/m²)</div>
+
+<div>\(\varepsilon\) : Farad/meter (F/m)</div>
+
+<div>\(\nabla\) : Del Operator</div>
+
+<div>\(\nabla^2\) : Laplacian Operator</div>
+
+</div>
+
+</div>
+
+<script src="chapters.js"></script>
+
+</body>
+</html>

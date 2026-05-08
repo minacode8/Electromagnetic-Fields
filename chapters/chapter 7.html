@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Steady State Magnetic Fields</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="chapters.css">
+
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+
+<script id="MathJax-script" async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="top">
+<div class="chapter">CHAPTER 7</div>
+<div class="main-title">STEADY STATE MAGNETIC FIELDS</div>
+</div>
+
+<div class="grid">
+
+<div class="box blue w6">
+<div class="header">
+<div class="num">1</div>
+<div class="bar">BASIC RELATIONS</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Magnetic Flux Density</h3>
+<div class="eq">\[B=\mu_0 H\]</div>
+</div>
+
+<div class="group">
+<h3>Magnetic Flux</h3>
+<div class="eq">\[\Phi=\int B\cdot dA\]</div>
+</div>
+
+<div class="group">
+<h3>Permeability</h3>
+<div class="eq">\[\mu_0=4\pi\times10^{-7}\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box green w6">
+<div class="header">
+<div class="num">2</div>
+<div class="bar">BIOT SAVART LAW</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Differential Form</h3>
+<div class="eq">\[dH=\frac{IdL\times \hat a_R}{4\pi R^2}\]</div>
+</div>
+
+<div class="group">
+<h3>Total Field</h3>
+<div class="eq">\[H=\oint\frac{IdL\times \hat a_R}{4\pi R^2}\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box purple w4">
+<div class="header">
+<div class="num">3</div>
+<div class="bar">INFINITE WIRE</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Magnetic Field</h3>
+<div class="eq">\[H=\frac{I}{2\pi r}\hat a_\phi\]</div>
+</div>
+
+<div class="group">
+<h3>Flux Density</h3>
+<div class="eq">\[B=\frac{\mu_0 I}{2\pi r}\hat a_\phi\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box orange w4">
+<div class="header">
+<div class="num">4</div>
+<div class="bar">FINITE WIRE</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Finite Segment</h3>
+<div class="eq">\[H=\frac{I}{4\pi\rho}(\sin\alpha_2-\sin\alpha_1)\hat a_\phi\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box cyan w4">
+<div class="header">
+<div class="num">5</div>
+<div class="bar">AMPERE LAW</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Circuital Law</h3>
+<div class="eq">\[\oint H\cdot dl=I_{en}\]</div>
+</div>
+
+<div class="group">
+<h3>Infinite Wire</h3>
+<div class="eq">\[H=\frac{I}{2\pi r}\hat a_\phi\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box pink w6">
+<div class="header">
+<div class="num">6</div>
+<div class="bar">CURRENT SHEETS</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Surface Current</h3>
+<div class="eq">\[H=\frac{1}{2}J_s\times \hat n\]</div>
+</div>
+
+<div class="group">
+<h3>Sheet Field</h3>
+<div class="eq">\[H=\frac{K}{2}\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box brown w6">
+<div class="header">
+<div class="num">7</div>
+<div class="bar">CURRENT LOOPS</div>
+</div>
+
+<div class="card">
+<div class="content">
+
+<div class="group">
+<h3>Circular Loop</h3>
+<div class="eq">\[H=\frac{I a^2}{2(a^2+z^2)^{3/2}}\hat a_z\]</div>
+</div>
+
+<div class="group">
+<h3>Center of Loop</h3>
+<div class="eq">\[H=\frac{I}{2a}\]</div>
+</div>
+
+<div class="group">
+<h3>Square Loop Center</h3>
+<div class="eq">\[B=\frac{\mu_0 I 8\sqrt2}{4\pi a}\]</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="box dark w4">
+<div class="header">
+<div class="num">8</div>
+<div class="bar">USEFUL NOTES</div>
+</div>
+
+<div class="card notes">
+<ul>
+<li>Use right hand rule for magnetic field direction.</li>
+<li>Magnetic field circles around current.</li>
+<li>Field decreases with distance from wire.</li>
+<li>Ampere law works best with symmetry.</li>
+<li>Units: \(H\) (A/m), \(B\) (T), \(\Phi\) (Wb)</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+<div class="footer">
+<div>\(H\) : Magnetic Field Intensity</div>
+<div>\(B\) : Magnetic Flux Density</div>
+<div>\(\Phi\) : Magnetic Flux</div>
+<div>\(\mu_0\) : Free Space Permeability</div>
+<div>\(I\) : Current</div>
+<div>\(r\) : Radial Distance</div>
+<div>\(J_s\) : Surface Current Density</div>
+</div>
+
+</div>
+
+<script src="chapters.js"></script>
+
+</body>
+</html>

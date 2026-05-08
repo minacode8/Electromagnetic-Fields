@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Gauss Law & Divergence</title>
+
+<link rel="stylesheet" href="chapters.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="top">
+<div class="chapter">CHAPTER 2</div>
+<div class="main-title">GAUSS LAW & DIVERGENCE</div>
+</div>
+
+<div class="grid">
+
+<!-- 1 -->
+
+<div class="box blue w6">
+
+<div class="header">
+<div class="num">1</div>
+<div class="bar">GAUSS LAW</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Gauss Law</h3>
+<div class="eq">
+\[
+\oint \vec D\cdot d\vec S=Q_{enc}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Electric Flux Density</h3>
+<div class="eq">
+\[
+\vec D=\varepsilon\vec E
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Closed Surface</h3>
+<div class="eq">
+\[
+\psi=\oint \vec D\cdot d\vec S
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 2 -->
+
+<div class="box green w6">
+
+<div class="header">
+<div class="num">2</div>
+<div class="bar">DIVERGENCE</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Divergence</h3>
+<div class="eq">
+\[
+\nabla\cdot\vec A
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Cartesian Form</h3>
+<div class="eq">
+\[
+\nabla\cdot\vec A=
+\frac{\partial A_x}{\partial x}+
+\frac{\partial A_y}{\partial y}+
+\frac{\partial A_z}{\partial z}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Physical Meaning</h3>
+<div class="eq">
+\[
+Net\ Outward\ Flux
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 3 -->
+
+<div class="box purple w4">
+
+<div class="header">
+<div class="num">3</div>
+<div class="bar">DEL OPERATOR</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Del Operator</h3>
+<div class="eq">
+\[
+\nabla=
+\hat a_x\frac{\partial}{\partial x}+
+\hat a_y\frac{\partial}{\partial y}+
+\hat a_z\frac{\partial}{\partial z}
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Gradient</h3>
+<div class="eq">
+\[
+\nabla V
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 4 -->
+
+<div class="box orange w4">
+
+<div class="header">
+<div class="num">4</div>
+<div class="bar">MAXWELL EQ.</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Point Form</h3>
+<div class="eq">
+\[
+\nabla\cdot\vec D=\rho_v
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Integral Form</h3>
+<div class="eq">
+\[
+\oint \vec D\cdot d\vec S=Q
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 5 -->
+
+<div class="box cyan w4">
+
+<div class="header">
+<div class="num">5</div>
+<div class="bar">DIVERGENCE THEOREM</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Theorem</h3>
+<div class="eq">
+\[
+\oint \vec D\cdot d\vec S=
+\iiint
+\nabla\cdot\vec D\ dv
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Volume Charge</h3>
+<div class="eq">
+\[
+Q=
+\iiint \rho_vdv
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 6 -->
+
+<div class="box pink w6">
+
+<div class="header">
+<div class="num">6</div>
+<div class="bar">SYMMETRY</div>
+</div>
+
+<div class="card">
+
+<div class="content">
+
+<div class="group">
+<h3>Spherical</h3>
+<div class="eq">
+\[
+\vec D=
+\frac{Q}{4\pi r^2}
+\hat a_r
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Cylindrical</h3>
+<div class="eq">
+\[
+\vec D=
+\frac{\rho_L}{2\pi\rho}
+\hat a_\rho
+\]
+</div>
+</div>
+
+<div class="group">
+<h3>Planar</h3>
+<div class="eq">
+\[
+\vec D=
+\frac{\rho_S}{2}
+\hat a_n
+\]
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 7 -->
+
+<div class="box brown w6">
+
+<div class="header">
+<div class="num">7</div>
+<div class="bar">USEFUL NOTES</div>
+</div>
+
+<div class="card notes">
+
+<ul>
+
+<li>Gauss law works best with symmetry.</li>
+
+<li>Divergence measures outward flux density.</li>
+
+<li>Closed surfaces are required in Gauss law.</li>
+
+<li>Electric flux leaves positive charges.</li>
+
+<li>Electric flux enters negative charges.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<div>\(\vec D\) : Electric Flux Density (C/m²)</div>
+
+<div>\(\rho_v\) : Volume Charge Density (C/m³)</div>
+
+<div>\(Q\) : Charge (C)</div>
+
+<div>\(\psi\) : Electric Flux (C)</div>
+
+<div>\(\nabla\) : Del Operator</div>
+
+<div>\(\vec E\) : Electric Field (V/m)</div>
+
+<div>\(d\vec S\) : Differential Surface</div>
+
+</div>
+
+</div>
+
+<script src="chapters.js"></script>
+
+</body>
+</html>
